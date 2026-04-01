@@ -23,18 +23,20 @@ repositories {
 dependencies {
     // Spring Boot
     implementation("org.springframework.boot:spring-boot-starter-web")
+    implementation("org.springframework.boot:spring-boot-starter-validation")
+    implementation("org.springframework.boot:spring-boot-starter-data-jpa")
+    implementation("org.springframework.boot:spring-boot-starter-data-redis")
 
     // Kotlin
     implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
     implementation("org.jetbrains.kotlin:kotlin-reflect")
-    implementation("org.springframework.boot:spring-boot-starter-data-redis")
-
-    // Dev Tools
-    developmentOnly("org.springframework.boot:spring-boot-devtools")
 
     // Database
     runtimeOnly("com.mysql:mysql-connector-j")
-    implementation("org.springframework.boot:spring-boot-starter-data-redis")
+    implementation("io.hypersistence:hypersistence-utils-hibernate-63:3.9.0")
+
+    // Dev Tools
+    developmentOnly("org.springframework.boot:spring-boot-devtools")
 
     // Test
     testImplementation("org.springframework.boot:spring-boot-starter-test")
